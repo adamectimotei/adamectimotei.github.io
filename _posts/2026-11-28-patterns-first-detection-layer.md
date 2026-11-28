@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Patterns: the first detection layer for pentest prompts"
+title: "Patterns: the boring layer that does most of the work"
 description: "Patterns alone find about half of the sensitive data in pentest work, with precision close to 90%. Where patterns come from, what makes them work on HTTP traffic, and where they stop being the right tool."
 series: masking
 part: 2
